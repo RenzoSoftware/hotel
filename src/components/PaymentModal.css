@@ -1,0 +1,292 @@
+.payment-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.payment-modal-content {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border: 2px solid #FFD700;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(255, 215, 0, 0.3);
+}
+
+.payment-modal-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.payment-modal-header h2 {
+  color: #FFD700;
+  margin: 0 0 10px 0;
+  font-size: 1.8em;
+  font-family: 'Playfair Display', serif;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.reservation-total {
+  color: #e74c3c;
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 0;
+}
+
+.payment-methods {
+  margin-bottom: 25px;
+}
+
+.method-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.method-tabs button {
+  padding: 12px 20px;
+  border: 2px solid #FFD700;
+  background: rgba(60, 60, 60, 0.9);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  flex: 1;
+  color: #FFD700;
+}
+
+.method-tabs button:hover {
+  background: rgba(255, 215, 0, 0.1);
+}
+
+.method-tabs button.active {
+  background: linear-gradient(135deg, #FF6B35, #FF8E35);
+  border-color: rgba(255, 107, 53, 0.3);
+  color: white;
+}
+
+.payment-form-container {
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #FFD700;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #FFD700;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: rgba(60, 60, 60, 0.9);
+  color: #ffffff;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #FFD700;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.form-group input::placeholder {
+  color: #999;
+  opacity: 1;
+}
+
+.card-input {
+  letter-spacing: 1px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.yape-payment {
+  text-align: center;
+}
+
+.qr-code {
+  margin-bottom: 20px;
+}
+
+.qr-placeholder {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 8px;
+  border: 2px dashed #ddd;
+}
+
+.qr-image {
+  width: 150px;
+  height: 150px;
+  background: white;
+  margin: 15px auto;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-text {
+  color: #666;
+  font-size: 12px;
+  text-align: center;
+}
+
+.yape-instructions {
+  background: #e8f4fd;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.yape-instructions h4 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+}
+
+.yape-instructions ol {
+  margin: 0;
+  padding-left: 20px;
+  text-align: left;
+}
+
+.yape-instructions li {
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.cash-payment {
+  text-align: center;
+  padding: 20px;
+}
+
+.cash-icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.cash-payment h4 {
+  color: #2c3e50;
+  margin: 0 0 10px 0;
+}
+
+.cash-payment p {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.reservation-code {
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 6px;
+  font-family: monospace;
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.pay-button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #FF6B35, #FF8E35);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+  border: 2px solid rgba(255, 107, 53, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.pay-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #FF8E35, #FF6B35);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
+  border-color: rgba(255, 107, 53, 0.6);
+}
+
+.pay-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.reservation-summary {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #95a5a6;
+}
+
+.reservation-summary h4 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+}
+
+.summary-details p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+  padding: 5px;
+}
+
+.modal-close:hover {
+  color: #e74c3c;
+}
+
+@media (max-width: 600px) {
+  .payment-modal-content {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .method-tabs {
+    flex-direction: column;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
